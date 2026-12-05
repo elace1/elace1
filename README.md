@@ -1,19 +1,16 @@
-# Hi, I'm Everett 👋
+# Hi, I'm Everett
 
-Welcome to my GitHub.
+I am an engineering undergrad at the University of Illinois Urbana-Champaign. For the past 2.5 years, I have worked at the Johns Hopkins University Applied Physics Laboratory, both in person and virtually. Much of my code is stored in a confidential, secured GitLab that is not publicly available.
 
-## About me
+## Current work and interests
 
-- 🔭 Currently working on personal projects in Python, including algorithmic trading and automation
-- 🌱 Learning: building and testing software with AI-assisted development
-- 📫 Reach me: open an issue on one of my repos
+- **Trading bots**: algorithmic strategies that combine models with macro and global-event views
+- **Edge AI**: running machine learning models on resource-constrained hardware
+- **Reinforcement learning**
+- **Physical AI and robotics**
 
-## Tech I use
+## Languages and tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
+**Languages:** Python, MATLAB, Java, C++
 
----
-
-*Thanks for stopping by!*
+**Tools:** Git, GitHub, GitLab, VS Code
