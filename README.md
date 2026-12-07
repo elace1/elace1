@@ -12,7 +12,7 @@ I am an engineering undergrad at the University of Illinois Urbana-Champaign. Fo
 - **Reinforcement learning**
 - **Physical AI and robotics**
 
-## Featured projects
+<!-- ## Featured projects
 
 <!-- TODO: fill in as projects are built and published -->
 
