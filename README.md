@@ -18,7 +18,7 @@ I am an engineering undergrad at the University of Illinois Urbana-Champaign. Fo
 
 ## Languages and tools
 
-**Languages:** Python, MATLAB, Java, C++, Fortran
+**Languages:** C++, Python, MATLAB, Java, SQL, Fortran
 
 **Hardware:** Raspberry Pi, Arduino, Teensy, XBee, Motors/Propellers, Camera, orientation IMU, altimeter, barometer, etc.
 
